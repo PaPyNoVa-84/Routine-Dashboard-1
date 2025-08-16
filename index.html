@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil</title>
+  <meta name="description" content="Site perso propre, rapide et déployable sur GitHub Pages.">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0b0f14">
+  <link rel="preload" href="/styles.css" as="style">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="inner container">
+      <a class="brand" href="/index.html"><span class="logo"></span> <span>Mon Site</span></a>
+      <div class="navlinks">
+        <a href="/index.html">Accueil</a>
+        <a href="/pages/projects.html">Projets</a>
+        <a href="/pages/habits.html">Habitudes</a>
+        <!-- Bouton "2ème cerveau" volontairement NON inclus ici -->
+        <button class="dark-toggle" onclick="toggleTheme()" aria-label="Basculer thème">🌓</button>
+      </div>
+    </div>
+  </nav>
+  <main class="container">
+
+<section class="hero">
+  <span class="badge">Propre & rapide</span>
+  <h1>On repart sur une base clean ✨</h1>
+  <p>Site statique moderne : responsive, thème sombre, déployable en 1 minute sur GitHub Pages. 
+  Les améliorations passées sont intégrées (nav claire, cartes, structure), mais sans le bouton “2ème cerveau”.</p>
+  <p>
+    <a class="btn" href="/pages/projects.html">Voir les projets</a>
+    <a class="btn ghost" href="/pages/habits.html">Suivre mes habitudes</a>
+  </p>
+</section>
+
+<section class="grid">
+  <div class="card span-6">
+    <h3>Performance</h3>
+    <div class="feature">
+      <div>🚀</div>
+      <div>
+        <p>HTML/CSS/JS pur, aucune dépendance. Idéal pour Pages, SEO et rapidité.</p>
+      </div>
+    </div>
+  </div>
+  <div class="card span-6">
+    <h3>Accessibilité</h3>
+    <div class="feature">
+      <div>♿</div>
+      <div>
+        <p>Contrastes corrects, navigation clavier, textes clairs.</p>
+      </div>
+    </div>
+  </div>
+  <div class="card span-6">
+    <h3>Dark mode persistant</h3>
+    <div class="feature">
+      <div>🌓</div>
+      <div>
+        <p>Choix du thème mémorisé dans <code>localStorage</code>.</p>
+      </div>
+    </div>
+  </div>
+  <div class="card span-6">
+    <h3>Évolutif</h3>
+    <div class="feature">
+      <div>🧩</div>
+      <div>
+        <p>Pages dédiées “Projets” & “Habitudes”. Le bouton “2ème cerveau” pourra être ajouté plus tard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="notice">
+  Astuce: presse <kbd>g</kbd> puis <kbd>h</kbd> pour ouvrir la page Habitudes.
+</div>
+
+  </main>
+  <footer>
+    <div class="container inner">
+      <span>© 2025 — Mon site</span>
+      <span class="badge">GitHub Pages ready</span>
+    </div>
+  </footer>
+  <script src="/script.js"></script>
+</body>
+</html>
